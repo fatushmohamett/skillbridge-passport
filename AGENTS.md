@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- SkillBridge scoring/mapping/readiness rules live in src/lib/skillbridge.ts (pure, tested in src/test/skillbridge.test.ts); UI only renders them.
+- App state persists to localStorage via src/components/sb/store.tsx, read in useEffect to avoid hydration mismatch.
